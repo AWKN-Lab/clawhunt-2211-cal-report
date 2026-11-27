@@ -1,0 +1,9 @@
+A-phase: 23 passed in 0.49s
+M1-disable-pii-scan: returncode=1 restored_sha_ok=pending
+M1-disable-pii-scan: restored_sha_ok=True
+M2-auc-constant: returncode=1 restored_sha_ok=pending
+M2-auc-constant: restored_sha_ok=True
+M3-drop-inline-svg: returncode=1 restored_sha_ok=pending
+M3-drop-inline-svg: restored_sha_ok=True
+C-phase: 23 passed in 0.63s
+MUTATION CHECK: PASS (mutants caught 3/3)
